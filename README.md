@@ -2,7 +2,7 @@
 
 Prize bond checker and diary for Pakistan. Website: https://bondcheck.pages.dev
 
-**Download:** [BondCheck.apk](https://github.com/subhanaliali925/bondcheck-app/raw/main/BondCheck.apk) · version 1.1.0 · 14 MB
+**Download:** [BondCheck.apk](https://github.com/subhanaliali925/bondcheck-app/raw/main/BondCheck.apk) · build 37 (3 Dec 2026) · 14 MB
 
 ## Install
 1. Download the APK on your Android phone and open it.
@@ -11,4 +11,4 @@ Prize bond checker and diary for Pakistan. Website: https://bondcheck.pages.dev
 
 Anyone can check bonds. The private diary opens only for its owner, with the owner's PIN or fingerprint.
 
-SHA-256: `3e63ae451f3653661f0b468237c7315c5060049140d0c17392882c41707d9669`
+SHA-256: `fe8af1eb57f912fa64d54e0439e69b3b1845ed5010fc0fe21bfe1f7f54ecd374`
